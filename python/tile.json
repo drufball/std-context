@@ -1,0 +1,7 @@
+{
+  "name": "drufball/std-context-python",
+  "version": "0.0.1",
+  "docs": "docs/index.md",
+  "describes": "python/setup",
+  "summary": "Useful agent context for python projects."
+}
